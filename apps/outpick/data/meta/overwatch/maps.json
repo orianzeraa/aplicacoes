@@ -1,0 +1,135 @@
+{
+  "game": "overwatch",
+  "patch": "S16-2026",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
+  "maps": [
+    {
+      "id": "kings-row",
+      "name": "King's Row",
+      "gepIds": ["212", "1713"],
+      "gepNames": ["KING'S ROW", "KINGS ROW"],
+      "mode": "hybrid",
+      "traits": ["tight-chokes", "long-sightlines"],
+      "favoredArchetypes": ["brawl", "poke"],
+      "heroWinRates": {
+        "reinhardt": 55.6,
+        "zarya": 54.9,
+        "lucio": 54.8,
+        "baptiste": 55.1,
+        "cassidy": 54.2,
+        "reaper": 53.7,
+        "ana": 54.5,
+        "kiriko": 54.1
+      }
+    },
+    {
+      "id": "watchpoint-gibraltar",
+      "name": "Watchpoint: Gibraltar",
+      "gepIds": ["388", "4622"],
+      "gepNames": ["WATCHPOINT: GIBRALTAR"],
+      "mode": "escort",
+      "traits": ["high-ground-dominant", "open-skybox", "long-sightlines"],
+      "favoredArchetypes": ["dive", "poke"],
+      "heroWinRates": {
+        "winston": 56.4,
+        "dva": 55.8,
+        "tracer": 55.2,
+        "genji": 54.6,
+        "ashe": 55.4,
+        "widowmaker": 54.9,
+        "ana": 55.3,
+        "kiriko": 54.7
+      }
+    },
+    {
+      "id": "ilios",
+      "name": "Ilios",
+      "gepIds": ["1645", "1850", "1853", "1854", "4731"],
+      "gepNames": ["ILIOS", "ILIOS WELL", "ILIOS LIGHTHOUSE", "ILIOS RUINS"],
+      "mode": "control",
+      "traits": ["environmental-hazards", "open-skybox", "flank-heavy"],
+      "favoredArchetypes": ["dive", "brawl"],
+      "heroWinRates": {
+        "lucio": 56.5,
+        "pharah": 55.9,
+        "tracer": 55.1,
+        "winston": 54.4,
+        "orisa": 54.2,
+        "brigitte": 54.8,
+        "cassidy": 53.9
+      }
+    },
+    {
+      "id": "colosseo",
+      "name": "Colosseo",
+      "gepIds": ["2868", "4791"],
+      "gepNames": ["COLOSSEO"],
+      "mode": "push",
+      "traits": ["long-sightlines", "high-ground-dominant", "flank-heavy"],
+      "favoredArchetypes": ["poke", "dive"],
+      "heroWinRates": {
+        "sigma": 55.2,
+        "ashe": 55.6,
+        "widowmaker": 54.4,
+        "tracer": 54.9,
+        "baptiste": 54.8,
+        "kiriko": 55.0,
+        "soldier-76": 53.8
+      }
+    },
+    {
+      "id": "new-junk-city",
+      "name": "New Junk City",
+      "gepIds": ["3603"],
+      "gepNames": ["NEW JUNK CITY"],
+      "mode": "flashpoint",
+      "traits": ["tight-chokes", "flank-heavy"],
+      "favoredArchetypes": ["brawl", "dive"],
+      "heroWinRates": {
+        "reinhardt": 54.4,
+        "zarya": 54.8,
+        "lucio": 56.1,
+        "reaper": 54.6,
+        "tracer": 54.9,
+        "brigitte": 55.0,
+        "kiriko": 54.7
+      }
+    },
+    {
+      "id": "hanaoka",
+      "name": "Hanaoka",
+      "gepIds": ["4439", "4790"],
+      "gepNames": ["HANAOKA"],
+      "mode": "clash",
+      "traits": ["tight-chokes", "flank-heavy", "high-ground-dominant"],
+      "favoredArchetypes": ["brawl", "dive"],
+      "heroWinRates": {
+        "dva": 55.3,
+        "orisa": 54.5,
+        "cassidy": 54.8,
+        "reaper": 54.2,
+        "lucio": 55.4,
+        "baptiste": 54.6,
+        "brigitte": 54.9
+      }
+    },
+    {
+      "id": "circuit-royal",
+      "name": "Circuit Royal",
+      "gepIds": ["2087"],
+      "gepNames": ["CIRCUIT ROYAL"],
+      "mode": "escort",
+      "traits": ["long-sightlines", "high-ground-dominant"],
+      "favoredArchetypes": ["poke"],
+      "heroWinRates": {
+        "sigma": 57.1,
+        "widowmaker": 56.3,
+        "ashe": 56.0,
+        "baptiste": 55.9,
+        "mercy": 54.1,
+        "ana": 54.8,
+        "soldier-76": 54.3
+      }
+    }
+  ]
+}

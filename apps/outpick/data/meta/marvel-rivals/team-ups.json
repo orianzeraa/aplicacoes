@@ -1,0 +1,88 @@
+{
+  "game": "marvel-rivals",
+  "patch": "S2.5-2026",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
+  "teamUps": [
+    {
+      "id": "gamma-charge",
+      "name": "Gamma Charge",
+      "anchorHeroId": "hulk",
+      "beneficiaryHeroIds": ["iron-man", "doctor-strange"],
+      "synergyBonus": 32,
+      "tier": "S",
+      "summary": "+Ativa Team-Up Gamma Charge"
+    },
+    {
+      "id": "ammo-overload",
+      "name": "Ammo Overload",
+      "anchorHeroId": "rocket-raccoon",
+      "beneficiaryHeroIds": ["the-punisher", "winter-soldier"],
+      "synergyBonus": 28,
+      "tier": "S",
+      "summary": "+Ativa Team-Up Ammo Overload"
+    },
+    {
+      "id": "chilling-charisma",
+      "name": "Chilling Charisma",
+      "anchorHeroId": "luna-snow",
+      "beneficiaryHeroIds": ["namor"],
+      "synergyBonus": 30,
+      "tier": "S",
+      "summary": "+Ativa Team-Up Chilling Charisma"
+    },
+    {
+      "id": "symbiote-bond",
+      "name": "Symbiote Bond",
+      "anchorHeroId": "venom",
+      "beneficiaryHeroIds": ["spider-man", "peni-parker"],
+      "synergyBonus": 24,
+      "tier": "A",
+      "summary": "+Ativa Team-Up Symbiote Bond"
+    },
+    {
+      "id": "metallic-chaos",
+      "name": "Metallic Chaos",
+      "anchorHeroId": "scarlet-witch",
+      "beneficiaryHeroIds": ["magneto"],
+      "synergyBonus": 24,
+      "tier": "A",
+      "summary": "+Ativa Team-Up Metallic Chaos"
+    },
+    {
+      "id": "ragnarok-rebirth",
+      "name": "Ragnarok Rebirth",
+      "anchorHeroId": "hela",
+      "beneficiaryHeroIds": ["loki"],
+      "synergyBonus": 25,
+      "tier": "S",
+      "summary": "+Ativa Team-Up Ragnarok Rebirth"
+    },
+    {
+      "id": "guardian-revival",
+      "name": "Guardian Revival",
+      "anchorHeroId": "adam-warlock",
+      "beneficiaryHeroIds": ["mantis"],
+      "synergyBonus": 22,
+      "tier": "A",
+      "summary": "+Ativa Team-Up Guardian Revival"
+    },
+    {
+      "id": "fastball-special",
+      "name": "Fastball Special",
+      "anchorHeroId": "hulk",
+      "beneficiaryHeroIds": ["wolverine"],
+      "synergyBonus": 20,
+      "tier": "A",
+      "summary": "+Ativa Team-Up Fastball Special"
+    },
+    {
+      "id": "planet-x-pals",
+      "name": "Planet X Pals",
+      "anchorHeroId": "groot",
+      "beneficiaryHeroIds": ["rocket-raccoon"],
+      "synergyBonus": 18,
+      "tier": "B",
+      "summary": "+Ativa Team-Up Planet X Pals"
+    }
+  ]
+}

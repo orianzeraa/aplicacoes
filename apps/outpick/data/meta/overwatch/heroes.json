@@ -1,0 +1,368 @@
+{
+  "game": "overwatch",
+  "patch": "S16-2026",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
+  "heroes": [
+    {
+      "id": "winston",
+      "name": "Winston",
+      "aliases": ["Winston", "Winton", "Macaco"],
+      "gepIds": ["9"],
+      "gepNames": ["WINSTON"],
+      "role": "tank",
+      "archetypes": ["dive"],
+      "tags": ["dive", "high-ground-control", "shield-tank"],
+      "tier": "S",
+      "metaScore": 89,
+      "stats": { "winRate": 52.6, "pickRate": 18.4, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "tracer", "bonus": 16, "reason": "Mergulho coordenado em alvos isolados" },
+        { "heroId": "ana", "bonus": 15, "reason": "Cura a distancia e Nano Boost no engajamento" },
+        { "heroId": "kiriko", "bonus": 12, "reason": "Swift Step acompanha o dive com Suzu" }
+      ]
+    },
+    {
+      "id": "dva",
+      "name": "D.Va",
+      "aliases": ["DVa", "D.Va", "Diva"],
+      "gepIds": ["122"],
+      "gepNames": ["DVA", "D.VA"],
+      "role": "tank",
+      "archetypes": ["dive", "hybrid"],
+      "tags": ["dive", "high-ground-control", "anti-dive"],
+      "tier": "S",
+      "metaScore": 91,
+      "stats": { "winRate": 53.2, "pickRate": 24.7, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "echo", "bonus": 12, "reason": "Domina espaco aereo e protege flanco" },
+        { "heroId": "kiriko", "bonus": 11, "reason": "Suzu garante retorno seguro do mergulho" }
+      ]
+    },
+    {
+      "id": "reinhardt",
+      "name": "Reinhardt",
+      "aliases": ["Rein", "Reinhardt"],
+      "gepIds": ["7"],
+      "gepNames": ["REINHARDT"],
+      "role": "tank",
+      "archetypes": ["brawl"],
+      "tags": ["shield-tank", "cc-heavy"],
+      "tier": "A",
+      "metaScore": 80,
+      "stats": { "winRate": 51.8, "pickRate": 21.5, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "lucio", "bonus": 20, "reason": "Speed Boost fecha distancia para Brawl" },
+        { "heroId": "baptiste", "bonus": 14, "reason": "Cura em area e Lamp sustentam avanco" }
+      ]
+    },
+    {
+      "id": "sigma",
+      "name": "Sigma",
+      "aliases": ["Sigma"],
+      "gepIds": ["571"],
+      "gepNames": ["SIGMA"],
+      "role": "tank",
+      "archetypes": ["poke"],
+      "tags": ["shield-tank", "cc-heavy"],
+      "tier": "S",
+      "metaScore": 88,
+      "stats": { "winRate": 53.0, "pickRate": 19.6, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "baptiste", "bonus": 15, "reason": "Combina pressao de Poke e sustentacao" },
+        { "heroId": "ashe", "bonus": 11, "reason": "Escudo protege angulos longos" }
+      ]
+    },
+    {
+      "id": "zarya",
+      "name": "Zarya",
+      "aliases": ["Zarya"],
+      "gepIds": ["104"],
+      "gepNames": ["ZARYA"],
+      "role": "tank",
+      "archetypes": ["brawl"],
+      "tags": ["cleanse", "anti-dive", "tank-buster"],
+      "tier": "A",
+      "metaScore": 84,
+      "stats": { "winRate": 52.3, "pickRate": 17.9, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "reaper", "bonus": 13, "reason": "Bolhas habilitam entrada agressiva em Brawl" },
+        { "heroId": "lucio", "bonus": 12, "reason": "Velocidade maximiza feixe com alta carga" }
+      ]
+    },
+    {
+      "id": "orisa",
+      "name": "Orisa",
+      "aliases": ["Orisa", "Cavalo"],
+      "gepIds": ["318"],
+      "gepNames": ["ORISA"],
+      "role": "tank",
+      "archetypes": ["brawl", "poke"],
+      "tags": ["anti-dive", "cc-heavy", "tank-buster"],
+      "tier": "A",
+      "metaScore": 82,
+      "stats": { "winRate": 51.4, "pickRate": 19.2, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "baptiste", "bonus": 12, "reason": "Fortify + cura explosiva segura linha frontal" }
+      ]
+    },
+    {
+      "id": "tracer",
+      "name": "Tracer",
+      "aliases": ["Tracer"],
+      "gepIds": ["3"],
+      "gepNames": ["TRACER"],
+      "role": "damage",
+      "archetypes": ["dive"],
+      "tags": ["dive"],
+      "tier": "S",
+      "metaScore": 93,
+      "stats": { "winRate": 53.5, "pickRate": 22.8, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "winston", "bonus": 16, "reason": "Foco sincronizado em suportes inimigos" }
+      ]
+    },
+    {
+      "id": "genji",
+      "name": "Genji",
+      "aliases": ["Genji"],
+      "gepIds": ["41"],
+      "gepNames": ["GENJI"],
+      "role": "damage",
+      "archetypes": ["dive"],
+      "tags": ["dive", "high-ground-control"],
+      "tier": "A",
+      "metaScore": 84,
+      "stats": { "winRate": 51.9, "pickRate": 20.3, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "ana", "bonus": 18, "reason": "Combo Nanoblade decisivo em lutas" },
+        { "heroId": "winston", "bonus": 13, "reason": "Pressiona backline junto ao salto" }
+      ]
+    },
+    {
+      "id": "pharah",
+      "name": "Pharah",
+      "aliases": ["Pharah", "Fara"],
+      "gepIds": ["8"],
+      "gepNames": ["PHARAH"],
+      "role": "damage",
+      "archetypes": ["poke", "dive"],
+      "tags": ["flier", "high-ground-control", "shield-breaker"],
+      "tier": "A",
+      "metaScore": 83,
+      "stats": { "winRate": 52.4, "pickRate": 14.1, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "mercy", "bonus": 22, "reason": "Dupla Pharmercy domina ceu aberto" }
+      ]
+    },
+    {
+      "id": "echo",
+      "name": "Echo",
+      "aliases": ["Echo"],
+      "gepIds": ["518"],
+      "gepNames": ["ECHO"],
+      "role": "damage",
+      "archetypes": ["dive", "poke"],
+      "tags": ["flier", "tank-buster", "high-ground-control"],
+      "tier": "A",
+      "metaScore": 85,
+      "stats": { "winRate": 52.2, "pickRate": 11.8, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "mercy", "bonus": 16, "reason": "Damage Boost amplifica combos aereos" }
+      ]
+    },
+    {
+      "id": "ashe",
+      "name": "Ashe",
+      "aliases": ["Ashe"],
+      "gepIds": ["512"],
+      "gepNames": ["ASHE"],
+      "role": "damage",
+      "archetypes": ["poke"],
+      "tags": ["hitscan", "sniper", "high-ground-control"],
+      "tier": "S",
+      "metaScore": 90,
+      "stats": { "winRate": 53.1, "pickRate": 23.4, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "mercy", "bonus": 16, "reason": "Boost de dano reduz abates para 1 headshot" }
+      ]
+    },
+    {
+      "id": "cassidy",
+      "name": "Cassidy",
+      "aliases": ["Cassidy", "McCree", "Cass"],
+      "gepIds": ["66"],
+      "gepNames": ["CASSIDY"],
+      "role": "damage",
+      "archetypes": ["brawl", "poke"],
+      "tags": ["hitscan", "anti-dive", "cc-heavy"],
+      "tier": "S",
+      "metaScore": 89,
+      "stats": { "winRate": 52.0, "pickRate": 28.1, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "reinhardt", "bonus": 11, "reason": "Joga protegido atras do escudo punindo flankers" }
+      ]
+    },
+    {
+      "id": "soldier-76",
+      "name": "Soldier: 76",
+      "aliases": ["Soldado 76", "Soldier", "Soldier 76"],
+      "gepIds": ["110"],
+      "gepNames": ["SOLDIER76", "SOLDIER: 76"],
+      "role": "damage",
+      "archetypes": ["poke", "hybrid"],
+      "tags": ["hitscan", "shield-breaker", "high-ground-control"],
+      "tier": "A",
+      "metaScore": 81,
+      "stats": { "winRate": 50.9, "pickRate": 24.5, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "baptiste", "bonus": 10, "reason": "Amplification Matrix multiplica dano continuo" }
+      ]
+    },
+    {
+      "id": "bastion",
+      "name": "Bastion",
+      "aliases": ["Bastion"],
+      "gepIds": ["21"],
+      "gepNames": ["BASTION"],
+      "role": "damage",
+      "archetypes": ["brawl", "poke"],
+      "tags": ["shield-breaker", "tank-buster"],
+      "tier": "B",
+      "metaScore": 74,
+      "stats": { "winRate": 50.4, "pickRate": 12.6, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "baptiste", "bonus": 14, "reason": "Immortality Field protege modo torre" }
+      ]
+    },
+    {
+      "id": "reaper",
+      "name": "Reaper",
+      "aliases": ["Reaper", "Ceifador"],
+      "gepIds": ["2"],
+      "gepNames": ["REAPER"],
+      "role": "damage",
+      "archetypes": ["brawl", "dive"],
+      "tags": ["tank-buster", "shield-breaker"],
+      "tier": "A",
+      "metaScore": 79,
+      "stats": { "winRate": 51.3, "pickRate": 15.9, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "lucio", "bonus": 15, "reason": "Speed Boost coloca Reaper em alcance letal" }
+      ]
+    },
+    {
+      "id": "widowmaker",
+      "name": "Widowmaker",
+      "aliases": ["Widow", "Widowmaker", "Viuva"],
+      "gepIds": ["10"],
+      "gepNames": ["WIDOWMAKER"],
+      "role": "damage",
+      "archetypes": ["poke"],
+      "tags": ["hitscan", "sniper", "high-ground-control"],
+      "tier": "A",
+      "metaScore": 84,
+      "stats": { "winRate": 51.1, "pickRate": 16.4, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "sigma", "bonus": 10, "reason": "Controla corredores longos com protecao" }
+      ]
+    },
+    {
+      "id": "ana",
+      "name": "Ana",
+      "aliases": ["Ana"],
+      "gepIds": ["315"],
+      "gepNames": ["ANA"],
+      "role": "support",
+      "archetypes": ["dive", "poke"],
+      "tags": ["burst-heal", "hitscan", "immobile-support", "cc-heavy"],
+      "tier": "S",
+      "metaScore": 93,
+      "stats": { "winRate": 52.8, "pickRate": 34.2, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "winston", "bonus": 15, "reason": "Cura longa distancia e Nano Boost" },
+        { "heroId": "genji", "bonus": 18, "reason": "Combo Nanoblade" }
+      ]
+    },
+    {
+      "id": "kiriko",
+      "name": "Kiriko",
+      "aliases": ["Kiriko", "Kiri"],
+      "gepIds": ["561"],
+      "gepNames": ["KIRIKO"],
+      "role": "support",
+      "archetypes": ["dive", "brawl", "hybrid"],
+      "tags": ["cleanse", "burst-heal", "anti-dive"],
+      "tier": "S",
+      "metaScore": 94,
+      "stats": { "winRate": 53.4, "pickRate": 32.8, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "winston", "bonus": 12, "reason": "Acompanha dive com teleporte e Suzu" }
+      ]
+    },
+    {
+      "id": "brigitte",
+      "name": "Brigitte",
+      "aliases": ["Brig", "Brigitte"],
+      "gepIds": ["405"],
+      "gepNames": ["BRIGITTE"],
+      "role": "support",
+      "archetypes": ["brawl", "dive"],
+      "tags": ["anti-dive", "cc-heavy"],
+      "tier": "S",
+      "metaScore": 88,
+      "stats": { "winRate": 54.1, "pickRate": 16.7, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "ana", "bonus": 20, "reason": "Guarda-costas ideal contra flankers em Ana" }
+      ]
+    },
+    {
+      "id": "baptiste",
+      "name": "Baptiste",
+      "aliases": ["Bap", "Baptiste"],
+      "gepIds": ["545"],
+      "gepNames": ["BAPTISTE"],
+      "role": "support",
+      "archetypes": ["poke", "brawl"],
+      "tags": ["burst-heal", "hitscan", "high-ground-control"],
+      "tier": "S",
+      "metaScore": 89,
+      "stats": { "winRate": 52.5, "pickRate": 21.4, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "sigma", "bonus": 15, "reason": "Sustentacao e dano hitscan em composicoes Poke" }
+      ]
+    },
+    {
+      "id": "lucio",
+      "name": "Lucio",
+      "aliases": ["Lucio", "Lúcio"],
+      "gepIds": ["121"],
+      "gepNames": ["LUCIO"],
+      "role": "support",
+      "archetypes": ["brawl", "dive"],
+      "tags": ["anti-dive"],
+      "tier": "A",
+      "metaScore": 86,
+      "stats": { "winRate": 52.9, "pickRate": 22.1, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "reinhardt", "bonus": 20, "reason": "Motor de velocidade da composicao Rush/Brawl" }
+      ]
+    },
+    {
+      "id": "mercy",
+      "name": "Mercy",
+      "aliases": ["Mercy"],
+      "gepIds": ["4"],
+      "gepNames": ["MERCY"],
+      "role": "support",
+      "archetypes": ["poke"],
+      "tags": ["flier"],
+      "tier": "B",
+      "metaScore": 75,
+      "stats": { "winRate": 50.8, "pickRate": 26.3, "banRate": 0 },
+      "synergiesWith": [
+        { "heroId": "pharah", "bonus": 22, "reason": "Pocket aereo potencializa Pharah" },
+        { "heroId": "ashe", "bonus": 16, "reason": "Damage Boost amplifica pickoffs" }
+      ]
+    }
+  ]
+}

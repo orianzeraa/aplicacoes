@@ -1,0 +1,347 @@
+{
+  "game": "marvel-rivals",
+  "patch": "S2.5-2026",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
+  "heroes": [
+    {
+      "id": "doctor-strange",
+      "name": "Doctor Strange",
+      "aliases": ["Doutor Estranho", "Strange", "Dr Strange"],
+      "gepIds": ["1018"],
+      "gepNames": ["DOCTOR STRANGE"],
+      "role": "vanguard",
+      "archetypes": ["brawl", "poke"],
+      "tags": ["shield-tank", "high-ground-control"],
+      "tier": "S",
+      "metaScore": 92,
+      "stats": { "winRate": 53.4, "pickRate": 38.2, "banRate": 14.5 },
+      "synergiesWith": [
+        { "heroId": "hulk", "bonus": 14, "reason": "Ativa Gamma Charge e amplia pressao frontal" },
+        { "heroId": "luna-snow", "bonus": 10, "reason": "Cura constante sustenta a linha de frente" }
+      ]
+    },
+    {
+      "id": "magneto",
+      "name": "Magneto",
+      "aliases": ["Magneto", "Mag"],
+      "gepIds": ["1037"],
+      "gepNames": ["MAGNETO"],
+      "role": "vanguard",
+      "archetypes": ["poke", "brawl"],
+      "tags": ["shield-tank", "anti-dive", "cleanse"],
+      "tier": "S",
+      "metaScore": 90,
+      "stats": { "winRate": 52.8, "pickRate": 34.1, "banRate": 9.8 },
+      "synergiesWith": [
+        { "heroId": "scarlet-witch", "bonus": 15, "reason": "Espada metalica amplifica dano de curto alcance" },
+        { "heroId": "cloak-and-dagger", "bonus": 9, "reason": "Bolhas protegem suportes durante engajamentos" }
+      ]
+    },
+    {
+      "id": "hulk",
+      "name": "Hulk",
+      "aliases": ["Hulk", "Bruce Banner", "Banner"],
+      "gepIds": ["1011"],
+      "gepNames": ["HULK", "BRUCE BANNER"],
+      "role": "vanguard",
+      "archetypes": ["dive", "brawl"],
+      "tags": ["dive", "cc-heavy", "anti-dive"],
+      "tier": "S",
+      "metaScore": 89,
+      "stats": { "winRate": 53.9, "pickRate": 18.4, "banRate": 29.2 },
+      "synergiesWith": [
+        { "heroId": "iron-man", "bonus": 18, "reason": "Ancora Gamma Charge para feixe amplificado" },
+        { "heroId": "doctor-strange", "bonus": 14, "reason": "Dupla de vanguarda com escudo e pressao" }
+      ]
+    },
+    {
+      "id": "venom",
+      "name": "Venom",
+      "aliases": ["Venom"],
+      "gepIds": ["1035"],
+      "gepNames": ["VENOM"],
+      "role": "vanguard",
+      "archetypes": ["dive"],
+      "tags": ["dive", "high-ground-control"],
+      "tier": "A",
+      "metaScore": 79,
+      "stats": { "winRate": 50.6, "pickRate": 22.7, "banRate": 4.1 },
+      "synergiesWith": [
+        { "heroId": "spider-man", "bonus": 16, "reason": "Sincroniza mergulho duplo na backline inimiga" }
+      ]
+    },
+    {
+      "id": "peni-parker",
+      "name": "Peni Parker",
+      "aliases": ["Peni", "Peni Parker"],
+      "gepIds": ["1042"],
+      "gepNames": ["PENI PARKER"],
+      "role": "vanguard",
+      "archetypes": ["poke", "brawl"],
+      "tags": ["anti-dive", "cc-heavy"],
+      "tier": "A",
+      "metaScore": 78,
+      "stats": { "winRate": 52.1, "pickRate": 15.8, "banRate": 3.4 },
+      "synergiesWith": [
+        { "heroId": "namor", "bonus": 12, "reason": "Minas e torretas travam qualquer composicao Dive" }
+      ]
+    },
+    {
+      "id": "groot",
+      "name": "Groot",
+      "aliases": ["Groot"],
+      "gepIds": ["1027"],
+      "gepNames": ["GROOT"],
+      "role": "vanguard",
+      "archetypes": ["brawl", "poke"],
+      "tags": ["shield-tank", "cc-heavy"],
+      "tier": "A",
+      "metaScore": 84,
+      "stats": { "winRate": 52.5, "pickRate": 24.3, "banRate": 11.2 },
+      "synergiesWith": [
+        { "heroId": "rocket-raccoon", "bonus": 14, "reason": "Cura constante e mobilidade nos ombros" }
+      ]
+    },
+    {
+      "id": "hela",
+      "name": "Hela",
+      "aliases": ["Hela"],
+      "gepIds": ["1024"],
+      "gepNames": ["HELA"],
+      "role": "duelist",
+      "archetypes": ["poke"],
+      "tags": ["hitscan", "sniper", "high-ground-control"],
+      "tier": "S",
+      "metaScore": 95,
+      "stats": { "winRate": 54.6, "pickRate": 31.2, "banRate": 36.4 },
+      "synergiesWith": [
+        { "heroId": "loki", "bonus": 14, "reason": "Ressurreicao passiva de Ragnarok Rebirth" }
+      ]
+    },
+    {
+      "id": "iron-man",
+      "name": "Iron Man",
+      "aliases": ["Homem de Ferro", "Tony Stark", "Ironman"],
+      "gepIds": ["1034"],
+      "gepNames": ["IRON MAN"],
+      "role": "duelist",
+      "archetypes": ["poke"],
+      "tags": ["flier", "shield-breaker", "high-ground-control"],
+      "tier": "A",
+      "metaScore": 82,
+      "stats": { "winRate": 51.8, "pickRate": 21.6, "banRate": 8.9 },
+      "synergiesWith": [
+        { "heroId": "hulk", "bonus": 20, "reason": "Recebe sobrecarga Gamma no Unibeam" }
+      ]
+    },
+    {
+      "id": "storm",
+      "name": "Storm",
+      "aliases": ["Tempestade", "Storm"],
+      "gepIds": ["1015"],
+      "gepNames": ["STORM"],
+      "role": "duelist",
+      "archetypes": ["poke", "brawl"],
+      "tags": ["flier", "shield-breaker"],
+      "tier": "S",
+      "metaScore": 91,
+      "stats": { "winRate": 55.2, "pickRate": 19.5, "banRate": 28.7 },
+      "synergiesWith": [
+        { "heroId": "doctor-strange", "bonus": 10, "reason": "Aura de velocidade/dano acelera avanco da equipe" }
+      ]
+    },
+    {
+      "id": "the-punisher",
+      "name": "The Punisher",
+      "aliases": ["Justiceiro", "Punisher"],
+      "gepIds": ["1014"],
+      "gepNames": ["THE PUNISHER", "PUNISHER"],
+      "role": "duelist",
+      "archetypes": ["poke", "brawl"],
+      "tags": ["hitscan", "shield-breaker", "tank-buster"],
+      "tier": "A",
+      "metaScore": 81,
+      "stats": { "winRate": 50.9, "pickRate": 27.4, "banRate": 2.5 },
+      "synergiesWith": [
+        { "heroId": "rocket-raccoon", "bonus": 18, "reason": "Municao infinita derrete barreiras e tanques" }
+      ]
+    },
+    {
+      "id": "spider-man",
+      "name": "Spider-Man",
+      "aliases": ["Homem-Aranha", "Homem Aranha", "Miranha", "Spiderman"],
+      "gepIds": ["1036"],
+      "gepNames": ["SPIDER-MAN"],
+      "role": "duelist",
+      "archetypes": ["dive"],
+      "tags": ["dive", "high-ground-control"],
+      "tier": "A",
+      "metaScore": 80,
+      "stats": { "winRate": 50.4, "pickRate": 26.8, "banRate": 15.6 },
+      "synergiesWith": [
+        { "heroId": "venom", "bonus": 16, "reason": "Recebe habilidade simbionte explosiva" }
+      ]
+    },
+    {
+      "id": "namor",
+      "name": "Namor",
+      "aliases": ["Namor"],
+      "gepIds": ["1045"],
+      "gepNames": ["NAMOR"],
+      "role": "duelist",
+      "archetypes": ["poke", "hybrid"],
+      "tags": ["anti-dive", "high-ground-control"],
+      "tier": "S",
+      "metaScore": 88,
+      "stats": { "winRate": 53.7, "pickRate": 20.1, "banRate": 18.4 },
+      "synergiesWith": [
+        { "heroId": "luna-snow", "bonus": 18, "reason": "Monstro de gelo amplia controle contra dive" }
+      ]
+    },
+    {
+      "id": "wolverine",
+      "name": "Wolverine",
+      "aliases": ["Wolverine", "Logan"],
+      "gepIds": ["1049"],
+      "gepNames": ["WOLVERINE"],
+      "role": "duelist",
+      "archetypes": ["brawl", "dive"],
+      "tags": ["tank-buster", "shield-breaker", "cc-heavy"],
+      "tier": "S",
+      "metaScore": 90,
+      "stats": { "winRate": 54.1, "pickRate": 16.9, "banRate": 32.1 },
+      "synergiesWith": [
+        { "heroId": "hulk", "bonus": 14, "reason": "Arremesso Fastball Special inicia foco em tanques" }
+      ]
+    },
+    {
+      "id": "winter-soldier",
+      "name": "Winter Soldier",
+      "aliases": ["Soldado Invernal", "Bucky"],
+      "gepIds": ["1041"],
+      "gepNames": ["WINTER SOLDIER"],
+      "role": "duelist",
+      "archetypes": ["brawl", "poke"],
+      "tags": ["anti-dive", "tank-buster", "cc-heavy", "shield-breaker"],
+      "tier": "S",
+      "metaScore": 91,
+      "stats": { "winRate": 53.2, "pickRate": 29.4, "banRate": 17.8 },
+      "synergiesWith": [
+        { "heroId": "rocket-raccoon", "bonus": 17, "reason": "Sobrecarga de municao garante resets em cadeia" }
+      ]
+    },
+    {
+      "id": "scarlet-witch",
+      "name": "Scarlet Witch",
+      "aliases": ["Feiticeira Escarlate", "Wanda"],
+      "gepIds": ["1038"],
+      "gepNames": ["SCARLET WITCH"],
+      "role": "duelist",
+      "archetypes": ["brawl", "hybrid"],
+      "tags": ["anti-dive"],
+      "tier": "B",
+      "metaScore": 70,
+      "stats": { "winRate": 49.4, "pickRate": 18.2, "banRate": 1.2 },
+      "synergiesWith": [
+        { "heroId": "magneto", "bonus": 15, "reason": "Habilita espada caotica para Magneto" }
+      ]
+    },
+    {
+      "id": "luna-snow",
+      "name": "Luna Snow",
+      "aliases": ["Luna", "Luna Snow"],
+      "gepIds": ["1031"],
+      "gepNames": ["LUNA SNOW"],
+      "role": "strategist",
+      "archetypes": ["poke", "brawl"],
+      "tags": ["burst-heal", "immobile-support", "hitscan"],
+      "tier": "S",
+      "metaScore": 94,
+      "stats": { "winRate": 53.6, "pickRate": 41.5, "banRate": 22.3 },
+      "synergiesWith": [
+        { "heroId": "namor", "bonus": 18, "reason": "Ancora do Team-Up Chilling Charisma" }
+      ]
+    },
+    {
+      "id": "cloak-and-dagger",
+      "name": "Cloak & Dagger",
+      "aliases": ["Manto e Adaga", "Cloak", "Dagger", "C&D"],
+      "gepIds": ["1025"],
+      "gepNames": ["CLOAK & DAGGER", "CLOAK AND DAGGER"],
+      "role": "strategist",
+      "archetypes": ["brawl", "hybrid"],
+      "tags": ["burst-heal", "cleanse", "anti-dive"],
+      "tier": "S",
+      "metaScore": 89,
+      "stats": { "winRate": 52.9, "pickRate": 39.8, "banRate": 6.4 },
+      "synergiesWith": [
+        { "heroId": "magneto", "bonus": 10, "reason": "Sobrevivencia alta em lutas prolongadas" }
+      ]
+    },
+    {
+      "id": "mantis",
+      "name": "Mantis",
+      "aliases": ["Mantis"],
+      "gepIds": ["1020"],
+      "gepNames": ["MANTIS"],
+      "role": "strategist",
+      "archetypes": ["dive", "poke"],
+      "tags": ["anti-dive", "cc-heavy"],
+      "tier": "A",
+      "metaScore": 85,
+      "stats": { "winRate": 53.8, "pickRate": 25.1, "banRate": 5.2 },
+      "synergiesWith": [
+        { "heroId": "adam-warlock", "bonus": 15, "reason": "Ressurreicao Guardian Revival com Adam Warlock" }
+      ]
+    },
+    {
+      "id": "rocket-raccoon",
+      "name": "Rocket Raccoon",
+      "aliases": ["Rocket", "Guaxinim"],
+      "gepIds": ["1023"],
+      "gepNames": ["ROCKET RACCOON"],
+      "role": "strategist",
+      "archetypes": ["poke", "brawl"],
+      "tags": ["burst-heal", "shield-breaker"],
+      "tier": "A",
+      "metaScore": 84,
+      "stats": { "winRate": 53.5, "pickRate": 28.9, "banRate": 3.1 },
+      "synergiesWith": [
+        { "heroId": "the-punisher", "bonus": 18, "reason": "Ancora Ammo Overload com Punisher" },
+        { "heroId": "winter-soldier", "bonus": 17, "reason": "Ancora Ammo Overload com Bucky" }
+      ]
+    },
+    {
+      "id": "loki",
+      "name": "Loki",
+      "aliases": ["Loki"],
+      "gepIds": ["1016"],
+      "gepNames": ["LOKI"],
+      "role": "strategist",
+      "archetypes": ["poke", "hybrid"],
+      "tags": ["burst-heal", "cleanse", "anti-dive"],
+      "tier": "S",
+      "metaScore": 88,
+      "stats": { "winRate": 53.1, "pickRate": 23.4, "banRate": 7.9 },
+      "synergiesWith": [
+        { "heroId": "hela", "bonus": 14, "reason": "Revive instantaneo com Ragnarok Rebirth" }
+      ]
+    },
+    {
+      "id": "adam-warlock",
+      "name": "Adam Warlock",
+      "aliases": ["Adam", "Adam Warlock"],
+      "gepIds": ["1046"],
+      "gepNames": ["ADAM WARLOCK"],
+      "role": "strategist",
+      "archetypes": ["poke"],
+      "tags": ["burst-heal", "hitscan", "immobile-support"],
+      "tier": "A",
+      "metaScore": 80,
+      "stats": { "winRate": 51.7, "pickRate": 14.3, "banRate": 2.0 },
+      "synergiesWith": [
+        { "heroId": "mantis", "bonus": 15, "reason": "Ancora Guardian Revival com Mantis" }
+      ]
+    }
+  ]
+}

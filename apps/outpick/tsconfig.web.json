@@ -1,0 +1,25 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "composite": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "noEmit": true,
+    "types": ["vite/client"]
+  },
+  "include": [
+    "src/renderer/**/*.ts",
+    "src/renderer/**/*.tsx",
+    "src/shared/**/*.ts",
+    "src/core/engine/meta-index.ts",
+    "src/core/engine/recommendation.engine.ts",
+    "src/core/engine/tactical-alerts.engine.ts",
+    "src/core/engine/swap-detector.ts",
+    "src/core/engine/ban-recommender.ts",
+    "src/core/adapters/marvel-rivals/marvel-rivals.teamups.ts",
+    "src/core/adapters/overwatch/overwatch.archetypes.ts",
+    "src/core/mock/mock-scenarios.ts"
+  ]
+}

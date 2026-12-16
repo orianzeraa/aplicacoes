@@ -1,0 +1,7 @@
+dist-electron/
+dist-renderer/
+release/
+*.tsbuildinfo
+*.db
+*.db-shm
+*.db-wal

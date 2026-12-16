@@ -1,0 +1,135 @@
+{
+  "game": "marvel-rivals",
+  "patch": "S2.5-2026",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
+  "maps": [
+    {
+      "id": "hall-of-djalia",
+      "name": "Hall of Djalia",
+      "gepIds": ["hall_of_djalia"],
+      "gepNames": ["HALL OF DJAALIA", "HALL OF DJALIA", "INTERGALACTIC EMPIRE OF WAKANDA: HALL OF DJALIA"],
+      "mode": "convergence",
+      "traits": ["high-ground-dominant", "tight-chokes"],
+      "favoredArchetypes": ["brawl", "poke"],
+      "heroWinRates": {
+        "doctor-strange": 55.8,
+        "groot": 55.2,
+        "winter-soldier": 54.9,
+        "wolverine": 54.4,
+        "hela": 54.1,
+        "luna-snow": 54.6,
+        "cloak-and-dagger": 54.0,
+        "namor": 53.5
+      }
+    },
+    {
+      "id": "shin-shibuya",
+      "name": "Tokyo 2099: Shin-Shibuya",
+      "gepIds": ["shin_shibuya"],
+      "gepNames": ["SHIN-SHIBUYA", "TOKYO 2099: SHIN-SHIBUYA"],
+      "mode": "convergence",
+      "traits": ["high-ground-dominant", "open-skybox", "flank-heavy"],
+      "favoredArchetypes": ["dive", "poke"],
+      "heroWinRates": {
+        "hela": 56.2,
+        "iron-man": 54.7,
+        "spider-man": 53.8,
+        "venom": 53.2,
+        "namor": 55.1,
+        "peni-parker": 54.8,
+        "luna-snow": 54.2,
+        "hulk": 54.9
+      }
+    },
+    {
+      "id": "spider-islands",
+      "name": "Tokyo 2099: Spider-Islands",
+      "gepIds": ["spider_islands"],
+      "gepNames": ["SPIDER-ISLANDS", "TOKYO 2099: SPIDER-ISLANDS"],
+      "mode": "convoy",
+      "traits": ["high-ground-dominant", "open-skybox", "long-sightlines"],
+      "favoredArchetypes": ["poke", "dive"],
+      "heroWinRates": {
+        "hela": 56.8,
+        "storm": 56.1,
+        "iron-man": 55.3,
+        "magneto": 54.4,
+        "the-punisher": 53.7,
+        "adam-warlock": 53.9,
+        "namor": 54.2
+      }
+    },
+    {
+      "id": "yggdrasill-path",
+      "name": "Yggsgard: Yggdrasill Path",
+      "gepIds": ["yggdrasill_path"],
+      "gepNames": ["YGGDRASILL PATH", "YGGSGARD: YGGDRASILL PATH"],
+      "mode": "convoy",
+      "traits": ["long-sightlines", "high-ground-dominant", "open-skybox"],
+      "favoredArchetypes": ["poke", "brawl"],
+      "heroWinRates": {
+        "hela": 56.5,
+        "magneto": 55.1,
+        "doctor-strange": 54.7,
+        "the-punisher": 54.2,
+        "rocket-raccoon": 54.8,
+        "loki": 55.0,
+        "storm": 55.4
+      }
+    },
+    {
+      "id": "royal-palace",
+      "name": "Yggsgard: Royal Palace",
+      "gepIds": ["royal_palace"],
+      "gepNames": ["ROYAL PALACE", "YGGSGARD: ROYAL PALACE"],
+      "mode": "domination",
+      "traits": ["tight-chokes", "environmental-hazards", "flank-heavy"],
+      "favoredArchetypes": ["brawl", "dive"],
+      "heroWinRates": {
+        "hulk": 56.0,
+        "wolverine": 55.7,
+        "winter-soldier": 55.3,
+        "groot": 54.9,
+        "cloak-and-dagger": 55.1,
+        "mantis": 54.6,
+        "namor": 54.8
+      }
+    },
+    {
+      "id": "hells-heaven",
+      "name": "Hydra Charteris Base: Hell's Heaven",
+      "gepIds": ["hells_heaven"],
+      "gepNames": ["HELL'S HEAVEN", "HELLS HEAVEN", "HYDRA CHARTERIS BASE: HELL'S HEAVEN"],
+      "mode": "domination",
+      "traits": ["tight-chokes", "flank-heavy"],
+      "favoredArchetypes": ["brawl", "dive"],
+      "heroWinRates": {
+        "doctor-strange": 55.4,
+        "groot": 55.8,
+        "wolverine": 56.2,
+        "winter-soldier": 55.6,
+        "peni-parker": 54.7,
+        "loki": 54.5,
+        "cloak-and-dagger": 54.9
+      }
+    },
+    {
+      "id": "birnin-t-challa",
+      "name": "Wakanda: Birnin T'Challa",
+      "gepIds": ["birnin_tchalla"],
+      "gepNames": ["BIRNIN T'CHALLA", "WAKANDA: BIRNIN T'CHALLA"],
+      "mode": "domination",
+      "traits": ["high-ground-dominant", "flank-heavy", "open-skybox"],
+      "favoredArchetypes": ["dive", "brawl"],
+      "heroWinRates": {
+        "storm": 56.4,
+        "hulk": 55.5,
+        "venom": 53.9,
+        "spider-man": 54.1,
+        "namor": 55.6,
+        "luna-snow": 54.8,
+        "mantis": 54.9
+      }
+    }
+  ]
+}

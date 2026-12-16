@@ -1,0 +1,16 @@
+appId: com.orianzeraa.outpick
+productName: Outpick
+directories:
+  output: release
+files:
+  - dist-electron/**/*
+  - dist-renderer/**/*
+  - data/meta/**/*
+  - package.json
+win:
+  target:
+    - nsis
+  artifactName: "${productName}-Setup-${version}.${ext}"
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true

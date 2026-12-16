@@ -18,7 +18,7 @@ Repositório central para organizar, desenvolver e versionar as minhas aplicaç�
 
 | Aplicação | Descrição | Stack | Status |
 | :--- | :--- | :--- | :--- |
-| *(nenhuma ainda)* | Adicione aqui cada nova aplicação criada em `apps/` | — | — |
+| [outpick](apps/outpick/) | Assistente tático em tempo real (Dashboard + Overlay) para Marvel Rivals e Overwatch | Overwolf Electron, TypeScript, React 19, Tailwind, Zustand, Zod, SQLite | Concluída (v0.1.0) |
 
 ## Convenções
 
