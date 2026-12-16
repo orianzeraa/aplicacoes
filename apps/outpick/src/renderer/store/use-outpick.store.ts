@@ -117,6 +117,7 @@ export const useOutpickStore = create<OutpickStoreState>((set, get) => ({
         statsByGame: {
           [selectedGame]: stats,
         },
+        activeToastSwap: snapshot.evaluation?.latestSwap ?? null,
       });
     } catch (err) {
       set({

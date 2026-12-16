@@ -5,6 +5,22 @@
   --bg-deep: #0b0e14;
   --bg-surface: #131823;
   --border-subtle: #1f2937;
+
+  /* Tactical HUD Overlay Tokens */
+  --hud-glass: rgba(11, 13, 18, 0.86);
+  --hud-glass-elevated: rgba(17, 20, 27, 0.92);
+  --hud-hairline: rgba(255, 255, 255, 0.08);
+  --hud-hairline-strong: rgba(255, 255, 255, 0.16);
+  --hud-text-primary: #f4f6f9;
+  --hud-text-secondary: #9aa4b2;
+  --hud-text-muted: #667080;
+  --hud-accent-primary: #e2e8f0;
+  --hud-role-tank: #5ba4e5;
+  --hud-role-dps: #e56372;
+  --hud-role-support: #4cc38a;
+  --hud-severity-critical: #ef4444;
+  --hud-severity-warning: #eab308;
+  --hud-severity-info: #94a3b8;
 }
 
 html,
@@ -13,7 +29,8 @@ body,
   height: 100%;
   margin: 0;
   padding: 0;
-  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
 
 body.dashboard-body {
@@ -23,7 +40,48 @@ body.dashboard-body {
 
 body.overlay-body {
   background-color: transparent;
-  color: #f9fafb;
+  color: var(--hud-text-primary);
   overflow: hidden;
   user-select: none;
+}
+
+/* Pro Esports HUD Surface */
+.hud-surface {
+  background: linear-gradient(165deg, rgba(19, 23, 31, 0.9) 0%, rgba(10, 12, 17, 0.88) 100%);
+  border: 1px solid var(--hud-hairline);
+  box-shadow:
+    0 14px 36px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+}
+
+.hud-surface-interactive {
+  border-color: rgba(244, 246, 249, 0.35);
+  box-shadow:
+    0 18px 42px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+.hud-display {
+  font-family: "Barlow Condensed", "Inter", system-ui, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.hud-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes hudToastCountdown {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+
+.hud-toast-timer {
+  transform-origin: left center;
+  animation: hudToastCountdown 5s linear forwards;
 }

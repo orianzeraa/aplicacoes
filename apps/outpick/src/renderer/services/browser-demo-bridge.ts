@@ -354,6 +354,18 @@ export function createBrowserDemoBridge(): OutpickBridgeApi {
   // Se aberto em /overlay.html via prévia web, já carrega um cenário demonstrativo para visualização imediata
   if (typeof window !== 'undefined' && window.location.pathname.includes('overlay')) {
     applyMockAction({ action: 'load_scenario', scenarioId: 'mr-air-threat-gamma' });
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('interactive') === '1') {
+      overlayMode = { ...overlayMode, interactive: true };
+    }
+    if (params.get('demo') === 'swap') {
+      applyMockAction({
+        action: 'swap_hero',
+        teamSide: 'enemy',
+        playerKey: 'enemy-1',
+        toHeroId: 'spider-man',
+      });
+    }
   }
 
   return {

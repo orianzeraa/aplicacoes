@@ -95,20 +95,21 @@ export function OverlayApp() {
 
   return (
     <div className="relative h-screen w-screen overflow-hidden bg-transparent">
-      {/* Barra superior visível SOMENTE no Modo Interativo (Alt+I) */}
+      {/* Barra tática minimalista visível SOMENTE no Modo Interativo (Alt+I) */}
       {overlayMode.interactive && (
-        <div className="pointer-events-auto fixed left-1/2 top-3 z-50 flex -translate-x-1/2 items-center gap-3 rounded-full border border-cyan-400/60 bg-[#0B0E14]/95 px-4 py-1.5 text-xs shadow-2xl">
-          <Move className="h-3.5 w-3.5 text-cyan-400" />
-          <span className="font-semibold text-cyan-100">
-            Modo Interativo — Arraste ou recolha os widgets
+        <div className="hud-surface hud-surface-interactive pointer-events-auto fixed bottom-6 left-1/2 z-50 flex -translate-x-1/2 items-center gap-3 px-4 py-2 text-xs">
+          <Move className="h-3.5 w-3.5 text-slate-300" />
+          <span className="hud-mono text-[11px] font-semibold uppercase tracking-wider text-slate-200">
+            Edição de HUD
           </span>
+          <span className="text-[11px] text-slate-400">Arraste para reposicionar</span>
           <button
             type="button"
             onClick={() => void setOverlayInteractive(false)}
-            className="inline-flex items-center gap-1 rounded-full bg-cyan-500 px-2.5 py-0.5 text-[11px] font-bold text-[#0B0E14] hover:bg-cyan-400"
+            className="hud-mono inline-flex items-center gap-1.5 bg-slate-100 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-[#0B0D12] transition hover:bg-white"
           >
             <Lock className="h-3 w-3" />
-            Voltar ao Jogo ({settings?.hotkeyToggleInteractive ?? 'Alt+I'})
+            Travar ({settings?.hotkeyToggleInteractive ?? 'Alt+I'})
           </button>
         </div>
       )}

@@ -1,9 +1,16 @@
-import { ChevronDown, ChevronUp, GripHorizontal } from 'lucide-react';
-import { memo, type PointerEvent as ReactPointerEvent, type ReactNode, useRef, useState } from 'react';
+import { ChevronDown, ChevronUp, GripVertical } from 'lucide-react';
+import {
+  memo,
+  type PointerEvent as ReactPointerEvent,
+  type ReactNode,
+  useRef,
+  useState,
+} from 'react';
 import type { OverlayWidgetPosition } from '../../../shared/schemas/settings.schema';
 
 interface DraggableWidgetFrameProps {
   title: string;
+  subtitle?: string;
   position: OverlayWidgetPosition;
   interactive: boolean;
   opacity: number;
@@ -12,19 +19,27 @@ interface DraggableWidgetFrameProps {
   children: ReactNode;
 }
 
+/**
+ * Container tático de HUD para widgets do Overlay.
+ * Estética broadcast minimalista (vidro fumê chanfrado, divisórias hairline, sem bordas neon).
+ */
 export const DraggableWidgetFrame = memo(function DraggableWidgetFrame({
   title,
+  subtitle,
   position,
   interactive,
   opacity,
-  widthClass = 'w-72',
+  widthClass = 'w-[272px]',
   onChangePosition,
   children,
 }: DraggableWidgetFrameProps) {
   const [dragOffset, setDragOffset] = useState<{ x: number; y: number } | null>(null);
-  const startRef = useRef<{ pointerX: number; pointerY: number; origX: number; origY: number } | null>(
-    null,
-  );
+  const startRef = useRef<{
+    pointerX: number;
+    pointerY: number;
+    origX: number;
+    origY: number;
+  } | null>(null);
 
   if (!position.visible) return null;
 
@@ -71,45 +86,57 @@ export const DraggableWidgetFrame = memo(function DraggableWidgetFrame({
         transform: `translate3d(${currentX}px, ${currentY}px, 0)`,
         opacity,
       }}
-      className={`fixed left-0 top-0 ${widthClass} rounded-xl border bg-[#0B0E14]/92 shadow-2xl ${
+      className={`fixed left-0 top-0 ${widthClass} hud-surface ${
         interactive
-          ? 'pointer-events-auto border-cyan-400/60 ring-1 ring-cyan-400/25'
-          : 'pointer-events-none border-slate-700/70'
+          ? 'pointer-events-auto hud-surface-interactive'
+          : 'pointer-events-none'
       }`}
     >
+      {/* Micro-header tático */}
       <div
         onPointerDown={handlePointerDown}
         onPointerMove={handlePointerMove}
         onPointerUp={handlePointerUp}
-        className={`flex items-center justify-between gap-2 border-b border-slate-800/80 px-3 py-1.5 ${
-          interactive ? 'cursor-grab active:cursor-grabbing bg-cyan-500/10' : 'bg-[#131823]/70'
+        className={`flex items-center justify-between gap-2 border-b border-white/[0.07] px-3 py-1.5 ${
+          interactive ? 'cursor-grab active:cursor-grabbing bg-white/[0.05]' : 'bg-white/[0.02]'
         }`}
       >
         <div className="flex items-center gap-1.5 min-w-0">
-          {interactive && <GripHorizontal className="h-3.5 w-3.5 text-cyan-400 shrink-0" />}
-          <span className="truncate text-[10px] font-bold uppercase tracking-wider text-slate-300">
+          {interactive ? (
+            <GripVertical className="h-3 w-3 shrink-0 text-slate-300" />
+          ) : (
+            <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-slate-200/80" />
+          )}
+          <span className="hud-mono truncate text-[10px] font-bold uppercase tracking-[0.16em] text-slate-300">
             {title}
           </span>
         </div>
 
-        {interactive && (
-          <button
-            type="button"
-            onPointerDown={(e) => e.stopPropagation()}
-            onClick={() => onChangePosition({ ...position, collapsed: !position.collapsed })}
-            className="rounded p-0.5 text-slate-400 hover:bg-slate-800 hover:text-slate-100"
-            title={position.collapsed ? 'Expandir widget' : 'Recolher widget'}
-          >
-            {position.collapsed ? (
-              <ChevronDown className="h-3.5 w-3.5" />
-            ) : (
-              <ChevronUp className="h-3.5 w-3.5" />
-            )}
-          </button>
-        )}
+        <div className="flex items-center gap-1.5 shrink-0">
+          {subtitle && (
+            <span className="hud-mono text-[10px] font-medium uppercase tracking-wider text-slate-500">
+              {subtitle}
+            </span>
+          )}
+          {interactive && (
+            <button
+              type="button"
+              onPointerDown={(e) => e.stopPropagation()}
+              onClick={() => onChangePosition({ ...position, collapsed: !position.collapsed })}
+              className="rounded-sm p-0.5 text-slate-400 transition hover:bg-white/10 hover:text-white"
+              title={position.collapsed ? 'Expandir widget' : 'Recolher widget'}
+            >
+              {position.collapsed ? (
+                <ChevronDown className="h-3 w-3" />
+              ) : (
+                <ChevronUp className="h-3 w-3" />
+              )}
+            </button>
+          )}
+        </div>
       </div>
 
-      {!position.collapsed && <div className="p-2.5">{children}</div>}
+      {!position.collapsed && children}
     </section>
   );
 });

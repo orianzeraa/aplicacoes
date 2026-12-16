@@ -1,4 +1,3 @@
-import { AlertTriangle, ShieldAlert, Sparkles } from 'lucide-react';
 import { memo } from 'react';
 import type { Archetype } from '../../../shared/schemas/common.schema';
 import type { TacticalAlert } from '../../../shared/schemas/engine.schema';
@@ -17,8 +16,21 @@ interface CompHealthWidgetProps {
   onChangePosition: (next: OverlayWidgetPosition) => void;
 }
 
+const SEVERITY_BAR_COLOR: Record<TacticalAlert['severity'], string> = {
+  critical: 'var(--hud-severity-critical)',
+  warning: 'var(--hud-severity-warning)',
+  info: 'var(--hud-severity-info)',
+};
+
+const SEVERITY_TEXT_COLOR: Record<TacticalAlert['severity'], string> = {
+  critical: 'text-slate-100',
+  warning: 'text-slate-200',
+  info: 'text-slate-400',
+};
+
 /**
- * Indicador compacto de Composição / Team-Ups e fraquezas críticas detectadas.
+ * Telemetria minimalista de Composição, Team-Ups e Alertas Críticos.
+ * Sem caixas coloridas aninhadas — utiliza barras verticais de 2px e tipografia limpa.
  */
 export const CompHealthWidget = memo(function CompHealthWidget({
   alerts,
@@ -30,8 +42,7 @@ export const CompHealthWidget = memo(function CompHealthWidget({
   opacity,
   onChangePosition,
 }: CompHealthWidgetProps) {
-  const hasContent =
-    alerts.length > 0 || activeTeamUps.length > 0 || Boolean(allyArchetype);
+  const hasContent = alerts.length > 0 || activeTeamUps.length > 0 || Boolean(allyArchetype);
 
   if (!hasContent && !interactive) {
     return null;
@@ -39,66 +50,88 @@ export const CompHealthWidget = memo(function CompHealthWidget({
 
   return (
     <DraggableWidgetFrame
-      title="Composição & Alertas"
+      title="TELEMETRIA"
+      subtitle={alerts.length > 0 ? `${alerts.length} ALERTA${alerts.length > 1 ? 'S' : ''}` : 'OK'}
       position={position}
       interactive={interactive}
       opacity={opacity}
-      widthClass="w-76"
+      widthClass="w-[276px]"
       onChangePosition={onChangePosition}
     >
-      <div className="space-y-2">
-        {allyArchetype && enemyArchetype && (
-          <div className="flex items-center justify-between gap-2 text-[10px] font-semibold">
-            <span className="rounded border border-cyan-500/30 bg-cyan-500/10 px-1.5 py-0.5 text-cyan-300">
-              Time: {ARCHETYPE_LABELS_PT[allyArchetype]}
-            </span>
-            <span className="rounded border border-rose-500/30 bg-rose-500/10 px-1.5 py-0.5 text-rose-300">
-              Inimigo: {ARCHETYPE_LABELS_PT[enemyArchetype]}
-            </span>
+      {/* Linha de duelo de arquétipos */}
+      {allyArchetype && enemyArchetype && (
+        <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2 border-b border-white/[0.06] px-3 py-2">
+          <div className="min-w-0">
+            <div className="hud-mono text-[9px] uppercase tracking-widest text-slate-500">
+              Seu Time
+            </div>
+            <div className="hud-display truncate text-[14px] font-bold uppercase text-slate-100">
+              {ARCHETYPE_LABELS_PT[allyArchetype]}
+            </div>
           </div>
-        )}
 
-        {activeTeamUps.length > 0 && (
-          <div className="flex flex-wrap gap-1">
-            {activeTeamUps.map((tu) => (
+          <span className="hud-mono text-[10px] font-semibold text-slate-600">VS</span>
+
+          <div className="min-w-0 text-right">
+            <div className="hud-mono text-[9px] uppercase tracking-widest text-slate-500">
+              Inimigo
+            </div>
+            <div className="hud-display truncate text-[14px] font-bold uppercase text-slate-300">
+              {ARCHETYPE_LABELS_PT[enemyArchetype]}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Team-Ups ativos em estilo minimalista metálico */}
+      {activeTeamUps.length > 0 && (
+        <div className="flex flex-wrap items-center gap-1.5 border-b border-white/[0.06] px-3 py-2">
+          <span className="hud-mono text-[9px] font-semibold uppercase tracking-widest text-slate-500">
+            Team-Up
+          </span>
+          {activeTeamUps.map((tu) => (
+            <span
+              key={tu}
+              className="hud-mono bg-white/[0.08] px-1.5 py-0.5 text-[10px] font-semibold text-slate-100"
+            >
+              {tu}
+            </span>
+          ))}
+        </div>
+      )}
+
+      {/* Lista limpa de alertas com barra lateral fina */}
+      {alerts.length === 0 ? (
+        <div className="flex items-center gap-2 px-3 py-2.5 text-[11px] text-slate-400">
+          <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+          Composição equilibrada
+        </div>
+      ) : (
+        <ul className="divide-y divide-white/[0.05]">
+          {alerts.slice(0, 3).map((alert) => (
+            <li
+              key={alert.id}
+              className="relative flex items-center justify-between gap-2 px-3 py-2"
+            >
               <span
-                key={tu}
-                className="inline-flex items-center gap-1 rounded border border-violet-500/40 bg-violet-500/15 px-1.5 py-0.5 text-[10px] font-semibold text-violet-200"
-              >
-                <Sparkles className="h-2.5 w-2.5" />
-                {tu}
+                aria-hidden="true"
+                style={{ backgroundColor: SEVERITY_BAR_COLOR[alert.severity] }}
+                className="absolute bottom-1.5 left-0 top-1.5 w-[2.5px]"
+              />
+              <span className={`truncate text-[11.5px] font-medium ${SEVERITY_TEXT_COLOR[alert.severity]}`}>
+                {alert.badge}
               </span>
-            ))}
-          </div>
-        )}
-
-        {alerts.length === 0 ? (
-          <div className="text-[11px] text-emerald-300/90">Composição equilibrada</div>
-        ) : (
-          <div className="space-y-1">
-            {alerts.slice(0, 3).map((alert) => {
-              const isCritical = alert.severity === 'critical';
-              return (
-                <div
-                  key={alert.id}
-                  className={`flex items-center gap-1.5 rounded border px-2 py-1 text-[11px] font-semibold ${
-                    isCritical
-                      ? 'border-rose-500/45 bg-rose-500/15 text-rose-200'
-                      : 'border-amber-500/40 bg-amber-500/15 text-amber-100'
-                  }`}
-                >
-                  {isCritical ? (
-                    <ShieldAlert className="h-3 w-3 shrink-0 text-rose-400" />
-                  ) : (
-                    <AlertTriangle className="h-3 w-3 shrink-0 text-amber-300" />
-                  )}
-                  <span className="truncate">{alert.badge}</span>
-                </div>
-              );
-            })}
-          </div>
-        )}
-      </div>
+              <span className="hud-mono shrink-0 text-[9px] uppercase tracking-wider text-slate-500">
+                {alert.severity === 'critical'
+                  ? 'CRÍT'
+                  : alert.severity === 'warning'
+                    ? 'AVISO'
+                    : 'MAPA'}
+              </span>
+            </li>
+          ))}
+        </ul>
+      )}
     </DraggableWidgetFrame>
   );
 });

@@ -12,8 +12,8 @@ export type OverlayWidgetPosition = z.infer<typeof OverlayWidgetPositionSchema>;
 
 export const OverlayWidgetsConfigSchema = z.object({
   quickCounter: OverlayWidgetPositionSchema.default({ x: 24, y: 24, visible: true, collapsed: false }),
-  compHealth: OverlayWidgetPositionSchema.default({ x: 24, y: 310, visible: true, collapsed: false }),
-  enemySwapToast: OverlayWidgetPositionSchema.default({ x: 380, y: 24, visible: true, collapsed: false }),
+  compHealth: OverlayWidgetPositionSchema.default({ x: 24, y: 284, visible: true, collapsed: false }),
+  enemySwapToast: OverlayWidgetPositionSchema.default({ x: 316, y: 24, visible: true, collapsed: false }),
 });
 export type OverlayWidgetsConfig = z.infer<typeof OverlayWidgetsConfigSchema>;
 

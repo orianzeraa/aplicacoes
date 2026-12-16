@@ -70,7 +70,7 @@ export function evaluateTacticalAlerts(input: TacticalAlertsInput): TacticalAler
       id: 'alert-air-threat',
       code: 'UNCONTESTED_AIR_THREAT',
       severity: 'critical',
-      badge: 'Ameaca aerea sem resposta',
+      badge: 'Ameaça aérea sem resposta',
       detail: `${flierNames} jogando livre no ar sem nenhum hitscan no seu time.`,
       suggestedHeroIds: pickSuggestedHeroes(input.meta, ['hitscan'], excluded, input.roleFilter),
     });
@@ -92,8 +92,8 @@ export function evaluateTacticalAlerts(input: TacticalAlertsInput): TacticalAler
       badge: 'Falta de anti-dive / peel',
       detail:
         allyImmobileSupports > 0
-          ? 'Dive inimigo pesado contra suportes imoveis sem controle de grupo ou peel.'
-          : 'Composicao inimiga focada em dive sem herois de anti-dive no seu time.',
+          ? 'Dive inimigo pesado contra suportes imóveis sem controle de grupo ou peel.'
+          : 'Composição inimiga focada em dive sem heróis de anti-dive no seu time.',
       suggestedHeroIds: pickSuggestedHeroes(
         input.meta,
         ['anti-dive', 'cc-heavy'],
@@ -117,7 +117,7 @@ export function evaluateTacticalAlerts(input: TacticalAlertsInput): TacticalAler
       id: 'alert-shield-pressure',
       code: 'LOW_SHIELD_TANK_PRESSURE',
       severity: enemyShieldTanks >= 2 ? 'critical' : 'warning',
-      badge: 'Baixa pressao em escudos',
+      badge: 'Baixa pressão em escudos',
       detail: 'Falta dano sustentado para quebrar barreiras e pressionar a linha frontal inimiga.',
       suggestedHeroIds: pickSuggestedHeroes(
         input.meta,
@@ -169,7 +169,7 @@ export function evaluateTacticalAlerts(input: TacticalAlertsInput): TacticalAler
         code: 'MISSING_CORE_ROLE',
         severity: 'critical',
         badge: isMarvel ? 'Sem Strategist no time' : 'Sem Support no time',
-        detail: 'Composicao sem cura dedicada compromete todas as lutas prolongadas.',
+        detail: 'Composição sem cura dedicada compromete todas as lutas prolongadas.',
         suggestedHeroIds: input.meta.bundle.heroes
           .filter((h) => h.role === supportRole && !excluded.has(h.id))
           .sort((a, b) => b.metaScore - a.metaScore)
@@ -182,7 +182,7 @@ export function evaluateTacticalAlerts(input: TacticalAlertsInput): TacticalAler
         code: 'MISSING_CORE_ROLE',
         severity: 'warning',
         badge: isMarvel ? 'Sem Vanguard no time' : 'Sem Tank no time',
-        detail: 'Falta linha de frente para disputar objetivo e criar espaco.',
+        detail: 'Falta linha de frente para disputar objetivo e criar espaço.',
         suggestedHeroIds: input.meta.bundle.heroes
           .filter((h) => h.role === tankRole && !excluded.has(h.id))
           .sort((a, b) => b.metaScore - a.metaScore)
@@ -206,7 +206,7 @@ export function evaluateTacticalAlerts(input: TacticalAlertsInput): TacticalAler
       code: 'ARCHETYPE_MISMATCH',
       severity: 'info',
       badge: `Mapa favorece ${favoredLabel}`,
-      detail: `${input.map.name} favorece composicoes ${favoredLabel}; sua comp atual e ${input.allyArchetype.toUpperCase()}.`,
+      detail: `${input.map.name} favorece composições ${favoredLabel}; sua comp atual é ${input.allyArchetype.toUpperCase()}.`,
       suggestedHeroIds: input.meta.bundle.heroes
         .filter(
           (h) =>
